@@ -7,5 +7,5 @@ Building AI agents and automations with Python.
 - 🧪 Interested in: how models behave, break and can be tuned for real business tasks
 - 🌏 Based in Thailand, working remotely
 
-## Projects
-Light's Out Crew -> 
+## Games
+- **[Lights Out Crew](https://github.com/m0nonoko/lights-out-crew)** - Co-op top-down shooter for 1–4 players: flashlights on, power out, xenos everywhere.
